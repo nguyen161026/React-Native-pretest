@@ -1,7 +1,7 @@
 # PRE-TEST E1 — REACT NATIVE (E1-A)
 
-- Mã sinh viên: [Chưa trả lời]
-- Mã lớp: [Chưa trả lời]
+- Mã sinh viên: CDCNTT18B18
+- Mã lớp: CDCNTT18B18
 - Ngày thực hiện: 2026-12-03
 - Môi trường: [Chưa trả lời]
 - Hình thức: Open-book / No-AI; 45 phút; 100 điểm
